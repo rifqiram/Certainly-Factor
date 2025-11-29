@@ -1,0 +1,10 @@
+
+.deskripsi1::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 100, 255, 0.4); 
+    mix-blend-mode: color;          
+    pointer-events: none;
+}

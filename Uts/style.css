@@ -1,0 +1,39 @@
+body {
+    font-family: sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    width: auto;
+    background-color: #90147b;
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 40pt;
+}
+
+.navbar {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.navbar li a {
+    padding-right: 10px;
+    border-right: 1px solid #00f;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #90147b;
+    color: #fff;
+    padding: 2px;
+}

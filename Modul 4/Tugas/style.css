@@ -1,0 +1,41 @@
+nav {
+    background: #D2C1B6;
+    grid-area: nav;
+}
+
+header {
+    background: #234C6A;
+    color: bisque;
+    grid-area: header;
+    text-align: center;
+}
+
+section {
+    background: #456882;
+    grid-area: section;
+}
+
+footer {
+    background: #1B3C53 ;
+    grid-area: footer;
+    font-size: small;
+    text-align: center;
+    color: beige;
+}
+
+body {
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "nav section section"
+    "footer footer footer";
+    grid-template-rows: 80px 1fr 50px;
+    grid-template-columns: 20% 1fr 18%;
+    grid-gap: 5px;
+    height: 95vh;
+    margin: 10px;
+}
+
+header, nav, section, footer {
+    padding: 5px;
+}

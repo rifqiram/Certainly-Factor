@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Peminjaman Buku</title> 
+</head>
+<body>
+    <center><b>PERPUSTAKAAN KOTA MADIUN</b></center><br/>
+    <center>Formulir Peminjaman Buku</center><br/>
+    <form border="1" methode="post">
+        <table align="center"> 
+            <tbody><tr>
+                <td>
+                    <b>Nama</b></td><td><input placeholder="Masukan Nama Lengkap" size="50">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <b>ID Anggota</b></td><td><input placeholder="Masukan ID Anggota" size="50">
+                </td>
+            </tr>
+             <tr>
+                <td>
+                    <b>No Hp</b></td><td><input placeholder="Masukan No.Hp Aktif" size="50">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <b>Tempat/Tanggal lahir </b></td><td><input placeholder="Masukan Tempat/Tanggal lahir" size="50">
+                </td>
+            </tr>
+            <tr><td>
+                <b>Jenis Kelamin</b></td><td><input type="radio">Laki-laki</td>
+            
+            </tr><tr>
+            </tr>
+            <tr><td>
+                <b></b></td><td><input type="radio">Perempuan
+                </td>
+            </tr>
+             <tr>
+                <td>
+                    <b>Alamat Lengkap</b></td><td>
+                    <textarea rows="2" cols="52" wrap="physical" name="alamat lengkap"></textarea><br/>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <b>No Buku</b></td><td><input placeholder="Masukan No Buku yang Dipinjam" size="50">
+                </td>
+            </tr>
+            <tr><td>
+                <b>Judul Buku</b></td><td>
+                    <select name="Masukan Judul Buku">
+                        <option value="TS">The Selection
+                        </option><option value="RQ">Red Queen
+                        </option><option value="TRW">The Royal We
+                        </option><option value="CTR">A Court of Thrones and Roses
+                        </option><option value="AR">American Royal
+                        </option><option value="TPD">The Princess Diaries
+                        </option><option value="ToG">Thrones of Glass
+                        </option><option value="TQG">The Queen's Gambit
+                        </option><option value="FP">Failing for the Prince
+                        </option><option value="TSP">The Summer Prince
+                        </option>
+                    </select>
+                </td>
+            </tr>
+            <tr><td>
+                <b>Alasan Anda Meminjam Buku</b></td><td>
+                <textarea rows="10" cols="52" wrape="phsycal" name="Alasan anda meminjam buku"></textarea><br/>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Tanggal Peminjaman</b></td>
+                <td>
+                    <input type="date" name="tgl_pinjam" style="width: 250px;" placeholder="Tanggal Peminjaman">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Tanggal Pengembalian</b></td>
+                <td>
+                    <input type="date" name="tgl_kembali" style="width: 250px;" placeholder="Tanggal Pengembalian">
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </form><br/>
+    <footer>
+        <center>Formulir ini dibuat oleh Rifqi Ramadhan</center>
+    </footer>
+</body>
+</html>

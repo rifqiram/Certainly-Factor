@@ -1,0 +1,57 @@
+.header {
+    background: linear-gradient(#0e2a47);
+    color: aliceblue;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+}
+
+.navbar{
+    
+    text-align: right;
+    margin: 0 40%;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.navbar li a {
+    background-color: aliceblue; 
+    padding-right: 10px;
+    border-right: 1px solid #00f;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #2d6a68, #a7e9d1);
+    background-attachment: fixed;
+}
+
+.deskripsi1 {
+    background-image: url('dog.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: solid black;
+    font-family: "Anton";
+    display: flex;
+    align-items: center;
+    font-size: 40px; 
+    padding: 40px;
+
+}
+
+.deskripsi2 {
+
+    background-color: #ffffff;
+    font-family: "Poppins";
+    padding-bottom: 1%;
+    margin: 0 12%;
+}
+
+.footer {
+    font-family: Noto Serif Display;
+    text-align: center;
+}

@@ -1,0 +1,49 @@
+.header {
+    background: linear-gradient(#315848);
+    color: aliceblue;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+}
+
+.navbar{
+    text-align: right;
+    margin: 0 40%;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.navbar li a {
+    padding-right: 10px;
+    border-right: 1px solid #00f;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #cde7be;
+    background-attachment: fixed;
+}
+
+.deskripsi1 {
+    background: linear-gradient(to left, #caf7e2, #58b09c,#386150);
+    color: aliceblue;
+    font-family: "Anton";
+    font-size: 40px; 
+    margin: 0 12%;
+    padding: 2%;
+}
+
+.deskripsi2 {
+    background-color: #58b09c;
+    font-family: "Poppins";
+    padding-bottom: 1%;
+    margin: 0 12%;
+}
+
+.botton-nav{
+    font-family: Noto Serif Display;
+    text-align: center;
+}
